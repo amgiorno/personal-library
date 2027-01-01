@@ -1,0 +1,25 @@
+{
+  "id": "./",
+  "name": "Bookish Anne’s Library",
+  "short_name": "Anne’s Library",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#f5f3ee",
+  "theme_color": "#253d4a",
+  "description": "Personal book catalog and series tracker",
+  "icons": [
+    {
+      "src": "icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    }
+  ]
+}
